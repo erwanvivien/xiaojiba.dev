@@ -1,0 +1,80 @@
+.section {
+  padding-block: var(--section-space);
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+}
+
+.item {
+  padding-block: clamp(1.5rem, 4vw, 2.25rem);
+  border-top: 1px solid var(--border);
+}
+
+.item:last-child {
+  border-bottom: 1px solid var(--border);
+}
+
+.itemHeader {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.5rem 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.role {
+  font-size: clamp(1.15rem, 2.2vw, 1.4rem);
+  letter-spacing: -0.01em;
+}
+
+.org {
+  margin-top: 0.2rem;
+  color: var(--accent);
+  font-weight: 600;
+  font-size: 0.98rem;
+}
+
+.org a:hover {
+  text-decoration: underline;
+}
+
+.dates {
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  color: var(--text-faint);
+  white-space: nowrap;
+}
+
+.summary {
+  max-width: 46rem;
+  color: var(--text-muted);
+  line-height: 1.6;
+}
+
+.highlights {
+  margin-top: 1.1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  max-width: 46rem;
+}
+
+.highlights li {
+  position: relative;
+  padding-left: 1.2rem;
+  line-height: 1.55;
+}
+
+.highlights li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.55em;
+  width: 0.4rem;
+  height: 0.4rem;
+  border-radius: 1px;
+  background: var(--accent);
+}

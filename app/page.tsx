@@ -1,44 +1,43 @@
-import type { NextPage } from "next";
-import Head from "next/head";
-import Link from "next/link";
+import type { Metadata } from "next";
 
-import styles from "./Home.module.css";
-import { Card } from "../components/Card";
-import { websites } from "./websites";
+import { Nav } from "../components/Nav";
+import { Hero } from "../components/Hero";
+import { Impact } from "../components/Impact";
+import { Experience } from "../components/Experience";
+import { Projects } from "../components/Projects";
+import { Experiments } from "../components/Experiments";
+import { OpenSource } from "../components/OpenSource";
+import { About } from "../components/About";
+import { Contact } from "../components/Contact";
+import { Footer } from "../components/Footer";
 
-const Home: NextPage = () => {
-  return (
-    <div className={styles.container}>
-      <Head>
-        <title>Xiaojiba (@ErwanVi)</title>
-        <meta name="description" content="Xiaojiba's website" />
-        <link rel="icon" href="/favicon.ico" />
-        <meta name="google-adsense-account" content="ca-pub-2653993181090618" />
-      </Head>
-
-      <main className={styles.main}>
-        <h1 className={styles.title}>Welcome to Xiaojiba&apos;s website</h1>
-
-        <p className={styles.description}>
-          Meet me on{" "}
-          <Link href="https://github.com/erwanvivien" className={styles.link}>
-            Github
-          </Link>{" "}
-          and{" "}
-          <Link href="https://x.com/ErwanVi" className={styles.link}>
-            X (Twitter)
-          </Link>
-        </p>
-
-        <h2>Websites</h2>
-        <div className={styles.grid}>
-          {websites.map((website) => (
-            <Card key={website.title} {...website} />
-          ))}
-        </div>
-      </main>
-    </div>
-  );
+export const metadata: Metadata = {
+  alternates: {
+    canonical: "/",
+  },
 };
 
-export default Home;
+export default function Home() {
+  return (
+    <div id="top">
+      <a href="#main" className="skip-link">
+        Skip to content
+      </a>
+
+      <Nav />
+
+      <main id="main">
+        <Hero />
+        <Impact />
+        <Experience />
+        <Projects />
+        <Experiments />
+        <OpenSource />
+        <About />
+        <Contact />
+      </main>
+
+      <Footer />
+    </div>
+  );
+}

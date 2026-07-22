@@ -1,0 +1,26 @@
+.footer {
+  border-top: 1px solid var(--border);
+  padding-block: 2rem;
+}
+
+.inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem 1.5rem;
+  font-size: 0.85rem;
+  color: var(--text-faint);
+}
+
+.aka {
+  font-family: var(--font-mono);
+}
+
+.top {
+  color: var(--text-faint);
+}
+
+.top:hover {
+  color: var(--accent);
+}

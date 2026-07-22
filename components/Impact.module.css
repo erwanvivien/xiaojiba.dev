@@ -1,0 +1,40 @@
+.section {
+  padding-block: var(--section-space);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(13.5rem, 1fr));
+  gap: 1px;
+  background: var(--border);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+.card {
+  background: var(--bg-elevated);
+  padding: 1.5rem 1.4rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.value {
+  font-family: var(--font-mono);
+  font-size: clamp(1.8rem, 3.4vw, 2.3rem);
+  font-weight: 600;
+  color: var(--accent);
+  letter-spacing: -0.02em;
+}
+
+.label {
+  font-size: 0.98rem;
+  font-weight: 600;
+}
+
+.source {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  line-height: 1.4;
+}

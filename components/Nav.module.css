@@ -1,0 +1,130 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: color-mix(in srgb, var(--bg) 88%, transparent);
+  backdrop-filter: saturate(140%) blur(10px);
+  -webkit-backdrop-filter: saturate(140%) blur(10px);
+  border-bottom: 1px solid var(--border);
+}
+
+.inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  min-height: 3.75rem;
+  padding-block: 0.75rem;
+}
+
+.logo {
+  font-weight: 600;
+  font-size: 1.05rem;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+}
+
+.toggle {
+  position: relative;
+}
+
+.summary {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  cursor: pointer;
+  list-style: none;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+  padding: 0.45rem 0.8rem;
+  font-size: 0.9rem;
+  font-family: var(--font-mono);
+  user-select: none;
+}
+
+.summary::-webkit-details-marker,
+.summary::marker {
+  display: none;
+  content: "";
+}
+
+.nav {
+  position: absolute;
+  right: 0;
+  top: calc(100% + 0.5rem);
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 0.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  min-width: 12rem;
+  box-shadow: 0 12px 30px -14px rgba(0, 0, 0, 0.35);
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.list a {
+  display: block;
+  padding: 0.5rem 0.6rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.95rem;
+  color: var(--text-muted);
+}
+
+.list a:hover {
+  background: var(--bg-inset);
+  color: var(--text);
+}
+
+.cta {
+  text-align: center;
+  padding: 0.55rem 0.8rem;
+  border-radius: var(--radius-sm);
+  background: var(--text);
+  color: var(--bg);
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+@media (min-width: 760px) {
+  .summary {
+    display: none;
+  }
+
+  .toggle[open] .nav,
+  .nav {
+    display: flex;
+  }
+
+  .nav {
+    position: static;
+    flex-direction: row;
+    align-items: center;
+    border: 0;
+    box-shadow: none;
+    padding: 0;
+    background: transparent;
+    min-width: 0;
+    gap: 1.75rem;
+  }
+
+  .list {
+    flex-direction: row;
+    gap: 0.25rem;
+  }
+
+  .list a {
+    padding: 0.35rem 0.15rem;
+    font-size: 0.92rem;
+  }
+
+  .cta {
+    padding: 0.5rem 0.95rem;
+  }
+}

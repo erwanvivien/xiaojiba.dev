@@ -1,0 +1,152 @@
+.hero {
+  padding-block: clamp(3rem, 9vw, 6rem);
+}
+
+.inner {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: clamp(2rem, 6vw, 3rem);
+  align-items: center;
+}
+
+.copy {
+  max-width: 40rem;
+}
+
+.eyebrow {
+  font-family: var(--font-mono);
+  color: var(--accent);
+  font-weight: 600;
+  font-size: 1rem;
+  margin-bottom: 1rem;
+}
+
+.title {
+  font-size: clamp(2.2rem, 6vw, 3.6rem);
+  line-height: 1.08;
+  letter-spacing: -0.03em;
+  font-weight: 650;
+}
+
+.description {
+  margin-top: 1.25rem;
+  font-size: clamp(1.05rem, 1.6vw, 1.2rem);
+  line-height: 1.6;
+  color: var(--text-muted);
+  max-width: 36rem;
+}
+
+.availability {
+  margin-top: 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 0.95rem;
+  color: var(--text);
+  background: var(--bg-inset);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 0.5rem 1rem;
+  width: fit-content;
+}
+
+.dot {
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 50%;
+  background: #3aa65a;
+  flex-shrink: 0;
+}
+
+.actions {
+  margin-top: 2rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+}
+
+.primary,
+.secondary {
+  padding: 0.75rem 1.3rem;
+  border-radius: var(--radius-sm);
+  font-weight: 600;
+  font-size: 0.98rem;
+  transition: transform 0.15s var(--ease), background 0.15s var(--ease),
+    border-color 0.15s var(--ease);
+}
+
+.primary {
+  background: var(--text);
+  color: var(--bg);
+}
+
+.primary:hover {
+  background: var(--accent);
+}
+
+.secondary {
+  border: 1px solid var(--border-strong);
+}
+
+.secondary:hover {
+  border-color: var(--text);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .primary:hover,
+  .secondary:hover {
+    transform: translateY(-1px);
+  }
+}
+
+.links {
+  margin-top: 2.25rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  font-family: var(--font-mono);
+  font-size: 0.9rem;
+}
+
+.links a {
+  color: var(--text-muted);
+  border-bottom: 1px solid transparent;
+}
+
+.links a:hover {
+  color: var(--text);
+  border-color: var(--accent);
+}
+
+.graphic {
+  width: 100%;
+  max-width: 20rem;
+  justify-self: center;
+  opacity: 0.9;
+}
+
+.rails {
+  stroke: var(--border);
+}
+
+.links2 {
+  stroke: var(--accent);
+}
+
+.nodesPrimary {
+  fill: var(--accent);
+}
+
+.nodesFaint {
+  fill: var(--text-faint);
+}
+
+@media (min-width: 860px) {
+  .inner {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+
+  .graphic {
+    justify-self: end;
+  }
+}
