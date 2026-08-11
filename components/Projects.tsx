@@ -17,7 +17,11 @@ export function Projects() {
 
       <div className={styles.list}>
         {projects.map((project) => (
-          <article key={project.slug} className={styles.card}>
+          <article
+            key={project.slug}
+            id={`project-${project.slug}`}
+            className={styles.card}
+          >
             <div className={styles.main}>
               <h3 className={styles.title}>{project.title}</h3>
               <p className={styles.tagline}>{project.tagline}</p>
